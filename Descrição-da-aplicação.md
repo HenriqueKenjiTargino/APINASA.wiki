@@ -19,3 +19,7 @@
  * Conexão com a internet
 
  * Uso da API NASA(APOD)
+
+ * Dados organizados em classes e objetos instanciados
+
+ * Widgets de texto, imagem e botão
