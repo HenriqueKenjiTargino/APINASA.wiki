@@ -1,0 +1,1 @@
+## Imagens do protótipo do aplicativo mobile:
