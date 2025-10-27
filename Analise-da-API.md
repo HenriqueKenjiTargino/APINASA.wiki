@@ -6,11 +6,11 @@
 
  * Métodos e dados de autenticação:
 
- * Método: GET
+   * Método: GET
 
- * Autenticação: precisa de API Key
+   * Autenticação: precisa de API Key
 
-    * Exemplo de chamada: https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY
+   * Exemplo de chamada: https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY
 
  * Métodos disponíveis (endpoints):
 
