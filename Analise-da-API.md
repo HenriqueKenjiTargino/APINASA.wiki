@@ -1,8 +1,12 @@
 ## Analise da API
 
- #### URL da documentação: https://api.nasa.gov/
+ #### URL da documentação: 
 
- #### URl de acesso da API: https://api.nasa.gov/planetary/apod
+* https://api.nasa.gov/
+
+ #### URl de acesso da API:
+
+* https://api.nasa.gov/planetary/apod
 
  #### Métodos e dados de autenticação:
 
