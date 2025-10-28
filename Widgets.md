@@ -6,7 +6,7 @@
 
  * Descrição: Exibe o título da imagem
 
- * Tela: Imagem do dia
+ * Tela: Imagem do dia e imagem pesquisada
 
 #### Data
  
@@ -14,13 +14,13 @@
  
  * Descrição: Exibe a data da imagem
 
- * Tela: Imagem do dia
+ * Tela: Imagem do dia e imagem pesquisada
 
 #### url
 
  * Widget: Image.network
 
- * Descrição: Imagem do dia
+ * Descrição: Imagem do dia e imagem pesquisada
 
  * Tela: Mostra a imagem retornada pela API
 
@@ -30,7 +30,7 @@
 
  * Descrição: Descrição da imagem
 
- * Tela: Imagem do dia
+ * Tela: Imagem do dia e imagem pesquisada
 
 #### Button
 
@@ -38,7 +38,7 @@
 
  * Descrição: Permite buscar imagem por data
 
- * Tela: 
+ * Tela: Tela inicial
 
 #### TextField
  
@@ -46,4 +46,4 @@
 
  * Descrição: Campo para digitar a data
 
- * Tela:
+ * Tela: Tela inicial
