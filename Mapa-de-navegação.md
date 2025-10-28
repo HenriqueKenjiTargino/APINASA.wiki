@@ -1,3 +1,3 @@
 Aqui está o mapa de navegação do aplicativo:
 
-<img width="402" height="314" alt="image" src="https://github.com/user-attachments/assets/458c8135-6401-4aab-a380-197e2d9844cb" />
+<img width="649" height="393" alt="image" src="https://github.com/user-attachments/assets/825f0002-dea8-4b46-bd9e-e0e527a8a221" />
