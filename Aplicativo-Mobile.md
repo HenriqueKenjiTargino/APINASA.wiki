@@ -6,3 +6,4 @@ Tela de buscar imagem:
 
 Tela de créditos:
 
+Vídeo do aplicativo:
